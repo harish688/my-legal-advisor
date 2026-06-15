@@ -1,0 +1,65 @@
+# Dependencies
+node_modules/
+.pnp/
+.pnp.js
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+venv/
+.venv/
+*.egg-info/
+dist/
+build/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Build output
+.next/
+out/
+*.tsbuildinfo
+
+# Testing
+coverage/
+.pytest_cache/
+htmlcov/
+.coverage
+
+# Logs
+*.log
+npm-debug.log*
+
+# Secrets — NEVER commit
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Docker volumes
+postgres_data/
+minio_data/
+
+# Next.js scaffold defaults (not project assets)
+AGENTS.md
+next-env.d.ts
+
+# Misc
+.turbo/
+.vercel/
